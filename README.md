@@ -1,11 +1,14 @@
 # Project Kappa
 
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)
-![Platform](https://img.shields.io/badge/Platform-Mobile%20%2B%20Backend-0F766E.svg)
+![Status](https://img.shields.io/badge/Status-Alpha%20Testing-ff9800.svg)
+![Mobile](https://img.shields.io/badge/Mobile-Flutter-02569B.svg)
+![Backend](https://img.shields.io/badge/Backend-Oracle-F80000.svg)
 ![Build](https://img.shields.io/badge/Build-Ready-1D4ED8.svg)
 
-Project Kappa is a GPS-native territory capture game where real-world movement shapes a persistent shared map. It combines the motivation of a fitness product with the tension, territory control, and social energy of a competitive location game.
+Project Kappa is a GPS-native territory capture game where real-world movement shapes a persistent shared map. It is currently in alpha testing and combines the motivation of a fitness product with the tension, territory control, and social energy of a competitive location game.
+
+The mobile app is built with Flutter, and the backend is hosted on Oracle infrastructure.
 
 The public repository is intentionally high level. It showcases the product vision, platform architecture, and engineering structure without exposing proprietary gameplay systems, scoring details, balancing logic, or anti-cheat internals.
 
