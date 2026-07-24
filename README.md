@@ -1,6 +1,6 @@
 # Project Kappa
 
-![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/Status-Alpha%20Testing-ff9800.svg)
 ![Mobile](https://img.shields.io/badge/Mobile-Flutter-02569B.svg)
 ![Backend](https://img.shields.io/badge/Backend-Node.js-339933.svg)
@@ -9,9 +9,7 @@
 
 Project Kappa is a GPS-native territory capture game where real-world movement shapes a persistent shared map. It is currently in alpha testing and combines the motivation of a fitness product with the tension, territory control, and social energy of a competitive location game.
 
-The mobile app is built with Flutter, and the backend is hosted on Oracle infrastructure.
-
-The public repository is intentionally high level. It showcases the product vision, platform architecture, and engineering structure without exposing proprietary gameplay systems, scoring details, balancing logic, or anti-cheat internals.
+The mobile client is built with Flutter, while the backend services are deployed on Oracle Cloud Infrastructure.
 
 ## Product Snapshot
 
@@ -66,7 +64,7 @@ flowchart LR
     TE --> WS
   end
 
-  subgraph Storage["Storage"]
+  subgraph Storage["Persistence"]
     direction TB
     DB["SQLite Database"]
     UD["User Data"]
@@ -131,7 +129,7 @@ flowchart LR
 
 ## What This Repository Demonstrates
 
-- A production-minded mobile and backend architecture
+- Production-oriented mobile and backend architecture
 - A reusable territory engine for location-driven play
 - Offline-aware synchronization between client and server
 - Clean product framing suitable for a flagship portfolio project
@@ -145,9 +143,15 @@ npm run dev
 ```bash
 npm test
 ```
+## Screenshot
+## Alpha Testing UI
+<img width="752" height="1600" alt="WhatsApp Image 2026-07-24 at 10 53 12" src="https://github.com/user-attachments/assets/35a7e0e6-0d86-4b61-a995-373a8adc3965" />
+- Current alpha interface used during gameplay testing.sting
 
-## Notes
+## Gameplay Loop
 
-- This repository is presented as a public portfolio-safe version of the project.
-- Sensitive implementation details are intentionally omitted.
-- The focus here is architecture, product direction, and engineering polish.
+flowchart LR
+A[Start Run] --> B[Move]
+B --> C[Capture Territory]
+C --> D[Sync Progress]
+D --> E[Review Results]
